@@ -7,4 +7,4 @@ First: Another Disclaimer:
 Do not use it for real passwords or sesitive data
 
 
-**REAL** Content will follow soon :-)![alt](url)
+**REAL** Content will follow soon :-)!
